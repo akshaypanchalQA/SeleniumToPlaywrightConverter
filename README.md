@@ -8,6 +8,19 @@ A robust, web-based tool to convert Selenium Java (TestNG) test code into Playwr
 - **Async/Await Injection**: Automatically handles Playwright's async nature.
 - **Modern UI**: Dark-themed, responsive interface built with Vite + React.
 
+## How It Works
+
+```mermaid
+graph TD
+    A[User] -->|Paste Java Code| B(React UI)
+    B -->|POST /convert| C{FastAPI Server}
+    C -->|Input| D[Conversion Tool]
+    D -->|Regex Logic| D
+    D -->|Output| C
+    C -->|Playwright TS| B
+    B -->|Display Code| A
+```
+
 ## Prerequisites
 - Python 3.8+
 - Node.js 16+
